@@ -72,6 +72,5 @@ class ScheduleWidgetProvider : AppWidgetProvider() {
         if (intent.action == ACTION_REFRESH) updateAllWidgets(context)
     }
 }
-class UpdateWorker(context: Context, params: WorkerParameters) : Worker(context, params) {
     override fun doWork(): Result { ScheduleWidgetProvider.updateAllWidgets(applicationContext); return Result.success() }
 }
