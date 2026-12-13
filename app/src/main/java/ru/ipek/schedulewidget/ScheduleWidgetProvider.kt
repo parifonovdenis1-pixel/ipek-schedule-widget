@@ -8,13 +8,11 @@ import android.content.Context
 import android.content.Intent
 import android.view.View
 import android.widget.RemoteViews
-import androidx.work.*
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import java.text.SimpleDateFormat
 import java.util.*
-import java.util.concurrent.TimeUnit
 
 class ScheduleWidgetProvider : AppWidgetProvider() {
     companion object {
@@ -68,8 +66,6 @@ class ScheduleWidgetProvider : AppWidgetProvider() {
     }
     override fun onUpdate(context: Context, appWidgetManager: AppWidgetManager, appWidgetIds: IntArray) {
         updateAllWidgets(context)
-        val request = PeriodicWorkRequestBuilder<UpdateWorker>(1, TimeUnit.HOURS).build()
-        WorkManager.getInstance(context).enqueueUniquePeriodicWork("ipek_widget_sync", ExistingPeriodicWorkPolicy.KEEP, request)
     }
     override fun onReceive(context: Context, intent: Intent) {
         super.onReceive(context, intent)
