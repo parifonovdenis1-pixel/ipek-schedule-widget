@@ -11,12 +11,12 @@
             <TextView android:id="@+id/tv_group_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ИПЭК · В-24-1" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" />
             <TextView android:id="@+id/tv_date_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Загрузка расписания..." android:textColor="#94A3B8" android:textSize="12sp" />
         </LinearLayout>
-        <ImageButton android:id="@+id/btn_refresh" android:layout_width="34dp" android:layout_height="34dp" android:background="@drawable/bg_lesson_card" android:contentDescription="Обновить" android:padding="7dp" android:src="@drawable/ic_refresh" />
+        <TextView android:id="@+id/btn_refresh" android:layout_width="34dp" android:layout_height="34dp" android:background="@drawable/bg_lesson_card" android:text="↻" android:textColor="#FFFFFF" android:textSize="18sp" android:gravity="center" android:padding="7dp"  />
     </LinearLayout>
     <TextView android:id="@+id/tv_empty_state" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_lesson_card" android:gravity="center" android:padding="16dp" android:text="Нажмите ↻ для загрузки пар" android:textColor="#CBD5E1" android:textSize="13sp" android:visibility="visible" />
     <LinearLayout android:id="@+id/lessons_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
         <LinearLayout android:id="@+id/row_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6dp" android:background="@drawable/bg_lesson_card" android:gravity="center_vertical" android:orientation="horizontal" android:padding="8dp" android:visibility="gone">
-            <LinearLayout android:layout_width="68dp" android:layout_height="wrap_content" android:background="@drawable/bg_badge" android:gravity="center" android:orientation="vertical" android:paddingVertical="4dp">
+            <LinearLayout android:layout_width="68dp" android:layout_height="wrap_content" android:background="@drawable/bg_badge" android:gravity="center" android:orientation="vertical" android:paddingTop="4dp" android:paddingBottom="4dp">
                 <TextView android:id="@+id/num_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
                 <TextView android:id="@+id/time_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E2E8F0" android:textSize="10sp" />
             </LinearLayout>
@@ -26,7 +26,7 @@
             </LinearLayout>
         </LinearLayout>
         <LinearLayout android:id="@+id/row_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6dp" android:background="@drawable/bg_lesson_card" android:gravity="center_vertical" android:orientation="horizontal" android:padding="8dp" android:visibility="gone">
-            <LinearLayout android:layout_width="68dp" android:layout_height="wrap_content" android:background="@drawable/bg_badge" android:gravity="center" android:orientation="vertical" android:paddingVertical="4dp">
+            <LinearLayout android:layout_width="68dp" android:layout_height="wrap_content" android:background="@drawable/bg_badge" android:gravity="center" android:orientation="vertical" android:paddingTop="4dp" android:paddingBottom="4dp">
                 <TextView android:id="@+id/num_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
                 <TextView android:id="@+id/time_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E2E8F0" android:textSize="10sp" />
             </LinearLayout>
@@ -36,7 +36,7 @@
             </LinearLayout>
         </LinearLayout>
         <LinearLayout android:id="@+id/row_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6dp" android:background="@drawable/bg_lesson_card" android:gravity="center_vertical" android:orientation="horizontal" android:padding="8dp" android:visibility="gone">
-            <LinearLayout android:layout_width="68dp" android:layout_height="wrap_content" android:background="@drawable/bg_badge" android:gravity="center" android:orientation="vertical" android:paddingVertical="4dp">
+            <LinearLayout android:layout_width="68dp" android:layout_height="wrap_content" android:background="@drawable/bg_badge" android:gravity="center" android:orientation="vertical" android:paddingTop="4dp" android:paddingBottom="4dp">
                 <TextView android:id="@+id/num_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
                 <TextView android:id="@+id/time_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E2E8F0" android:textSize="10sp" />
             </LinearLayout>
@@ -46,7 +46,7 @@
             </LinearLayout>
         </LinearLayout>
         <LinearLayout android:id="@+id/row_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6dp" android:background="@drawable/bg_lesson_card" android:gravity="center_vertical" android:orientation="horizontal" android:padding="8dp" android:visibility="gone">
-            <LinearLayout android:layout_width="68dp" android:layout_height="wrap_content" android:background="@drawable/bg_badge" android:gravity="center" android:orientation="vertical" android:paddingVertical="4dp">
+            <LinearLayout android:layout_width="68dp" android:layout_height="wrap_content" android:background="@drawable/bg_badge" android:gravity="center" android:orientation="vertical" android:paddingTop="4dp" android:paddingBottom="4dp">
                 <TextView android:id="@+id/num_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
                 <TextView android:id="@+id/time_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E2E8F0" android:textSize="10sp" />
             </LinearLayout>
@@ -56,7 +56,7 @@
             </LinearLayout>
         </LinearLayout>
         <LinearLayout android:id="@+id/row_5" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6dp" android:background="@drawable/bg_lesson_card" android:gravity="center_vertical" android:orientation="horizontal" android:padding="8dp" android:visibility="gone">
-            <LinearLayout android:layout_width="68dp" android:layout_height="wrap_content" android:background="@drawable/bg_badge" android:gravity="center" android:orientation="vertical" android:paddingVertical="4dp">
+            <LinearLayout android:layout_width="68dp" android:layout_height="wrap_content" android:background="@drawable/bg_badge" android:gravity="center" android:orientation="vertical" android:paddingTop="4dp" android:paddingBottom="4dp">
                 <TextView android:id="@+id/num_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
                 <TextView android:id="@+id/time_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E2E8F0" android:textSize="10sp" />
             </LinearLayout>
